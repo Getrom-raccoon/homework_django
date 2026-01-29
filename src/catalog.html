@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .sidebar {
+            background-color: #343a40;
+            min-height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            width: 250px;
+            padding: 20px 0;
+        }
+        .sidebar .list-group-item {
+            background-color: #343a40;
+            color: #fff;
+            border: none;
+            border-radius: 0;
+            padding: 12px 20px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .sidebar .list-group-item:hover {
+            background-color: #495057;
+        }
+        .sidebar .list-group-item.active {
+            background-color: #0d6efd;
+            border-color: #0d6efd;
+        }
+        .content {
+            margin-left: 250px;
+            padding: 30px;
+        }
+        .product-card {
+            background-color: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 100%;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        .product-thumbnail {
+            background-color: #f8f9fa;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            color: #6c757d;
+        }
+        .product-title {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+        }
+        .product-price {
+            color: #0d6efd;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+        }
+        .product-description {
+            color: #666;
+            margin-bottom: 16px;
+        }
+        .btn-buy {
+            background-color: #0d6efd;
+            border-color: #0d6efd;
+            width: 100%;
+        }
+        .btn-buy:hover {
+            background-color: #0b5ed7;
+            border-color: #0a58ca;
+        }
+    </style>
+</head>
+<body>
+    <!-- Боковое меню -->
+    <div class="sidebar">
+        <div class="text-center mb-4">
+            <h4 class="text-white mb-0">Меню</h4>
+        </div>
+        <div class="list-group list-group-flush">
+            <a href="/" class="list-group-item">Главная</a>
+            <a href="/catalog" class="list-group-item active">Категории</a>
+            <a href="/category" class="list-group-item">Заказы</a>
+            <a href="/contacts" class="list-group-item">Контакты</a>
+        </div>
+    </div>
+
+    <!-- Основное содержимое -->
+    <div class="content">
+        <h1 class="mb-4">Категории</h1>
+
+        <div class="row">
+            <!-- Продукт 1 -->
+            <div class="col-md-6 mb-4">
+                <div class="product-card">
+                    <div class="product-thumbnail">
+                        📱
+                    </div>
+                    <div class="p-4">
+                        <h5 class="product-title">Программа</h5>
+                        <p class="product-price">$899</p>
+                        <p class="product-description">
+                            Тут будет описание программы
+                        </p>
+                        <button class="btn btn-buy">Купить</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Продукт 2 -->
+            <div class="col-md-6 mb-4">
+                <div class="product-card">
+                    <div class="product-thumbnail">
+                        💻
+                    </div>
+                    <div class="p-4">
+                        <h5 class="product-title">Игра</h5>
+                        <p class="product-price">$1,299</p>
+                        <p class="product-description">
+                            Тут будет описание игры
+                        </p>
+                        <button class="btn btn-buy">Купить</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Продукт 3 -->
+            <div class="col-md-6 mb-4">
+                <div class="product-card">
+                    <div class="product-thumbnail">
+                        🎧
+                    </div>
+                    <div class="p-4">
+                        <h5 class="product-title">Наушники</h5>
+                        <p class="product-price">$249</p>
+                        <p class="product-description">
+                            Тут будет описание наушников
+                        </p>
+                        <button class="btn btn-buy">Купить</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Продукт 4 -->
+            <div class="col-md-6 mb-4">
+                <div class="product-card">
+                    <div class="product-thumbnail">
+                        ⌚
+                    </div>
+                    <div class="p-4">
+                        <h5 class="product-title">Умные часы</h5>
+                        <p class="product-price">$349</p>
+                        <p class="product-description">
+                            Тут будет описание умных часов, хотя если они умные, они могут сами себе придумать описание
+                        </p>
+                        <button class="btn btn-buy">Купить</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
